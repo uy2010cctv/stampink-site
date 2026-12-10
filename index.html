@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StampInk: Local PDF Signer — Sign & Custom Seal Offline</title>
+  <style>
+    :root { --bg: #F7F3EA; --card: #FDFBF6; --ink: #1E1B18; --accent: #B8291E; --border: #DFD7C6; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; background-color: var(--bg);  color: var(--ink); line-height: 1.6; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 48px 24px 80px; }
+    .masthead { display: flex; align-items: center; gap: 18px; border-top: 4px solid var(--ink); border-bottom: 1px solid var(--border); padding: 24px 0; margin-bottom: 36px; flex-wrap: wrap; }
+    .masthead img { width: 72px; height: 72px; border-radius: 16px; box-shadow: 0 10px 24px rgba(0,0,0,0.16); }
+    .eyebrow { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+    h1 { font-family: Georgia, "New York", serif; font-size: clamp(32px, 5vw, 48px); line-height: 1.08; letter-spacing: -0.02em; }
+    .lead { font-size: 18px; opacity: 0.78; max-width: 720px; margin: 18px 0 36px; }
+    .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 18px; margin-bottom: 48px; }
+    .shot-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 10px; box-shadow: 0 14px 32px rgba(0,0,0,0.08); }
+    .shot-card img { width: 100%; border-radius: 8px; display: block; }
+    .shot-card figcaption { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; letter-spacing: 0.08em; text-align: center; opacity: 0.7; margin-top: 8px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 42px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 22px; }
+    .idx { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; font-weight: 700; color: var(--accent); display: block; margin-bottom: 8px; }
+    .card h3 { font-family: Georgia, "New York", serif; font-size: 17px; margin-bottom: 6px; }
+    .card p { font-size: 14px; opacity: 0.78; }
+    .pricing { background: var(--card); border: 2px solid var(--ink); border-radius: 12px; padding: 26px 28px; display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; margin-bottom: 48px; }
+    .price { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 32px; font-weight: 800; color: var(--accent); }
+    .price span { font-size: 12px; color: var(--ink); opacity: 0.7; display: block; letter-spacing: 0.1em; }
+    footer { border-top: 1px solid var(--border); padding-top: 24px; display: flex; gap: 24px; flex-wrap: wrap; font-size: 14px; }
+    footer a { color: var(--ink); text-decoration: none; font-weight: 600; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <img src="assets/icon.png" alt="StampInk App Icon" />
+      <div>
+        <div class="eyebrow">100% On-Device · No Subscription · iPhone &amp; iPad</div>
+        <h1>StampInk: Local PDF Signer</h1>
+      </div>
+    </header>
+    <p class="lead">Sign contracts, receipts, and agreements privately on your iPhone—no e-sign accounts, no cloud uploads. Draw smooth signatures, craft round or square seals, and flatten PDFs.</p>
+    <section class="shots">
+      <figure class="shot-card"><img src="assets/shot1.jpg" alt="Sign & Seal PDFs 100% Locally." loading="lazy" /><figcaption>ZERO CLOUD UPLOADS</figcaption></figure><figure class="shot-card"><img src="assets/shot2.jpg" alt="Craft Round Seals, Chops & Ink Signs." loading="lazy" /><figcaption>CUSTOM SEALS & SIGNATURES</figcaption></figure><figure class="shot-card"><img src="assets/shot3.jpg" alt="Drag, Resize, Date & Flatten Cleanly." loading="lazy" /><figcaption>PRECISE PAGE PLACEMENT</figcaption></figure><figure class="shot-card"><img src="assets/shot4.jpg" alt="Private Documents Never Leave iPhone." loading="lazy" /><figcaption>NO E-SIGN ACCOUNTS</figcaption></figure><figure class="shot-card"><img src="assets/shot5.jpg" alt="Unlimited Seals & PDF Signing Forever." loading="lazy" /><figcaption>LIFETIME ATELIER DEED</figcaption></figure>
+    </section>
+    <section class="grid">
+      <div class="card"><span class="idx">01</span><h3>Import & Flatten Locally</h3><p>Open any multi-page PDF from Files and render crisp flattened signed PDFs without uploading sensitive documents.</p></div>
+<div class="card"><span class="idx">02</span><h3>Built-In Electronic Seal Studio</h3><p>Generate classic arched round seals, traditional square chops, date stamps, or knock out white backgrounds from custom stamp images.</p></div>
+<div class="card"><span class="idx">03</span><h3>Smooth Bézier Ink Signatures</h3><p>Capture natural finger or Apple Pencil signatures in Ink Black, Navy Blue, or Vermilion Red.</p></div>
+<div class="card"><span class="idx">04</span><h3>Precision Multi-Page Placement</h3><p>Drag, resize, rotate, and adjust ink opacity on any page before exporting.</p></div>
+    </section>
+    <section class="pricing">
+      <div>
+        <div class="eyebrow">One-Time Lifetime License</div>
+        <h2 style="font-family: Georgia, "New York", serif; margin-bottom: 6px;">StampInk Pro (Lifetime)</h2>
+        <p style="font-size: 14px; opacity: 0.8; max-width: 560px;">Unlock unlimited signature & seal presets, custom stamp image import with background knock-out, and unlimited local PDF flattening & exports.</p>
+      </div>
+      <div class="price">$5.99<span>ONE-TIME · NO SUBSCRIPTION</span></div>
+    </section>
+    <footer>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support</a>
+      <a href="terms.html">Terms of Use</a>
+      <span style="opacity: 0.6;">© 2026 StampInk · Kris Fang</span>
+    </footer>
+  </div>
+</body>
+</html>
